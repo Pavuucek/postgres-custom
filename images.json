@@ -1,0 +1,29 @@
+{
+  "base": "ghcr.io/immich-app/postgres",
+  "images": [
+    {
+      "tag": "17-vectorchord1.5.0-pgvector0.8.7",
+      "aliases": [
+        "17-vectorchord1.5.0"
+      ],
+      "base_digest": "sha256:2da8a0f935d6193df18e05f55ecf56f1c2b5bb9b0e529be4e0f4bb38a5865556",
+      "postgis": "3.7.0+dfsg-3.pgdg12+1"
+    },
+    {
+      "tag": "18-vectorchord1.5.0-pgvector0.8.7",
+      "aliases": [
+        "18-vectorchord1.5.0"
+      ],
+      "base_digest": "sha256:144a8b17a1ad69b10086b64d5a5a76d360faf40d371f1d9818089329dfa9a122",
+      "postgis": "3.7.0+dfsg-3.pgdg12+1"
+    },
+    {
+      "tag": "19-vectorchord1.5.0-pgvector0.8.7",
+      "aliases": [
+        "19-vectorchord1.5.0"
+      ],
+      "base_digest": "sha256:a1c18549fff597b92a7b7dbe25aac3f0a284195b2ca49d89a5fb15a1a226e0c3",
+      "postgis": "3.7.0+dfsg-3.pgdg12+1"
+    }
+  ]
+}
